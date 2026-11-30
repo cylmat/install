@@ -6,8 +6,15 @@ Application
 - https://avast.com
 - https://ccleaner.com
 
+Ai
+- https://claude.com
+- https://goose-docs.ai
+- https://orca.dev
+- https://wmux.org
+
 Dev
 - https://code.visualstudio.com
+- https://github.com/apps/desktop
 
 ## Manager
 
