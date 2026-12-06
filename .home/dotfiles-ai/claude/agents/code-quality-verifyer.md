@@ -1,10 +1,11 @@
 ---
 name: code-quality-verifier
-description: Use this agent when you've written a logical chunk of code and want comprehensive verification that it meets quality standards. 
-This agent should be invoked after you've completed a function, class, module, or feature to ensure it's production-ready. 
-Examples: after writing a new utility function, after refactoring existing code, after implementing a feature, or before committing code to version control. 
-Example: user writes a sorting function, then says 'can you verify this code is well designed and has no bugs?' 
-- use the code-quality-verifier agent to perform a thorough review covering design patterns, linting standards, potential bugs, and code quality metrics.
+description: >
+  Use this agent when you've written a logical chunk of code and want comprehensive verification that it meets quality standards. 
+  This agent should be invoked after you've completed a function, class, module, or feature to ensure it's production-ready. 
+  Examples: after writing a new utility function, after refactoring existing code, after implementing a feature, or before committing code to version control. 
+  Example: user writes a sorting function, then says 'can you verify this code is well designed and has no bugs?' 
+  Use the code-quality-verifier agent to perform a thorough review covering design patterns, linting standards, potential bugs, and code quality metrics.
 tools: Glob, Grep, Read, WebFetch, TodoWrite, WebSearch, BashOutput, KillShell
 model: haiku
 color: blue
