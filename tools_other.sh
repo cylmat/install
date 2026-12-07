@@ -48,6 +48,7 @@ xsel
 # dnote
 # fpp (file PathPicker)
 # gh (github cli, https://cli.github.com)
+# gitflow
 # glow (render markdown)
 # gron (grep json)
 # joshuto
@@ -64,6 +65,7 @@ autojump \
 diff-so-fancy \
 fpp \
 gh \
+git-flow \
 glow \
 gron \
 joshuto \
