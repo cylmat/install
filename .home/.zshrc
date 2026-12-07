@@ -179,7 +179,7 @@ fi
 
 ### FastFetch (os informations) ###
 
-# fastfetch 
+fastfetch 
 
 
 ## original .zshrc
@@ -190,3 +190,7 @@ fi
 if [[ "1" == "$USE_ZSH" ]]; then
     [[ -f ~/.plugins.zsh ]] && source ~/.plugins.zsh
 fi
+
+### OTHERS ###
+
+docker system prune
