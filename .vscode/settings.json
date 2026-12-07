@@ -13,15 +13,21 @@
 
     "chat.agent.enabled": false,
     "chat.agent.thinkingStyle": "none",
+    // allowed paths
+    "chat.agent.sandbox.fileSystem.userConfiguredPaths": {
+      "readonlyPaths": [
+        "~/.copilot/instructions"
+      ]
+    },
     "chat.automations.enabled": true,
-    "chat.emptyChatState.enabled": false,
     "chat.customizations.marketplace.enabled": true,
+    "chat.emptyChatState.enabled": false,
+    "chat.focusWindowOnOpen": false,
     "chat.implicitContext.suggestedContext": false,
     // "chat.instructionsFilesLocations": { "./.copilot/regles-metier": true }
     "chat.math.enabled": false,
     "chat.mcp.access": "none",
     "chat.plugins.enabled": true,
-    "chat.focusWindowOnOpen": false,
 
     //
 
