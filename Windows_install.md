@@ -16,6 +16,10 @@ Dev
 - https://code.visualstudio.com
 - https://github.com/apps/desktop
 
+Portable
+- https://fr.libreoffice.org
+  + https://portableapps.com/apps/office/libreoffice_portable
+
 ## Manager
 
 * MS Store Ubuntu : https://apps.microsoft.com/store/detail/ubuntu-22042-lts/9PN20MSR04DW
