@@ -17,6 +17,9 @@ Dev
 - https://github.com/apps/desktop
 - https://notepad-plus-plus.org/downloads
 
+* https://insomnia.rest
+  * (https://postman.com/downloads)
+
 Portable
 - https://fr.libreoffice.org
   + https://portableapps.com/apps/office/libreoffice_portable
@@ -30,15 +33,22 @@ MS Store
 
 * Choco : https://docs.chocolatey.org/en-us/choco/setup#non-administrative-install
 
-Dev
-* https://www.postman.com/downloads
-
 App
 * https://www.docker.com/products/docker-desktop
 * https://portswigger.net/burp/communitydownload
-* https://insomnia.rest
 * https://www.wireshark.org/download.html
 
+### Terminal Windows
+
+```
+# download at : https://www.nerdfonts.com/font-downloads
+in browser : https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.zip
+Win / Settings / Personnalisation / Police (install)
+```
+
+```
+Terminal / Ubuntu Wsl / Apparence / Style de police
+```
 
 ### VSCode
 
@@ -55,7 +65,6 @@ https://fonts.google.com/specimen/Fira+Code
 Chrome
 - Dev apps : https://chromewebstore.google.com/category/extensions/productivity/developer
 - Password manager : https://bitwarden.com/browser-start (or https://proton.me/fr/pass)
-- Secure shell : https://chromewebstore.google.com/detail/secure-shell
 - Api tester : https://chromewebstore.google.com/detail/talend-api-tester-free-ed
 - Raindrop.io : Bookmarks manager
 - https://bitwarden.com
