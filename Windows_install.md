@@ -15,21 +15,23 @@ Ai
 Dev
 - https://code.visualstudio.com
 - https://github.com/apps/desktop
+- https://notepad-plus-plus.org/downloads
 
 Portable
 - https://fr.libreoffice.org
   + https://portableapps.com/apps/office/libreoffice_portable
+ 
+MS Store
+* MS Store PerformanceTest : https://apps.microsoft.com/detail/9nx2vqg25jxj
+* MS Store PowerToys : https://apps.microsoft.com/detail/xp89dcgq3k6vld
+* MS Store Ubuntu : https://apps.microsoft.com/detail/9pdxgncfsczv
 
 ## Manager
 
-* MS Store Ubuntu : https://apps.microsoft.com/store/detail/ubuntu-22042-lts/9PN20MSR04DW
-* MS Store PowerToys : https://apps.microsoft.com/store/detail/microsoft-powertoys/XP89DCGQ3K6VLD
 * Choco : https://docs.chocolatey.org/en-us/choco/setup#non-administrative-install
 
 Dev
-* https://code.visualstudio.com/download
 * https://www.postman.com/downloads
-* https://notepad-plus-plus.org/downloads
 
 App
 * https://www.docker.com/products/docker-desktop
