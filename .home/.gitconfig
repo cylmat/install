@@ -75,6 +75,7 @@
     changed = yellow bold
     untracked = red bold
 [core]
+    # git config --global core.editor vim
     # linux: input, win: true (both sides)
     autocrlf = input
     editor = vim
