@@ -29,14 +29,16 @@ MS Store
 * MS Store PowerToys : https://apps.microsoft.com/detail/xp89dcgq3k6vld
 * MS Store Ubuntu : https://apps.microsoft.com/detail/9pdxgncfsczv
 
+Other
+* https://www.docker.com/products/docker-desktop
+* https://portswigger.net/burp/communitydownload
+* https://www.wireshark.org/download.html
+
+
 ## Manager
 
 * Choco : https://docs.chocolatey.org/en-us/choco/setup#non-administrative-install
 
-App
-* https://www.docker.com/products/docker-desktop
-* https://portswigger.net/burp/communitydownload
-* https://www.wireshark.org/download.html
 
 ### Terminal Windows
 
