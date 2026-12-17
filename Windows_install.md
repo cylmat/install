@@ -37,7 +37,8 @@ Other
 
 ## Manager
 
-* Choco : https://docs.chocolatey.org/en-us/choco/setup#non-administrative-install
+* Choco : https://chocolatey.org/install
+  * (https://docs.chocolatey.org/en-us/choco/setup#non-administrative-install)
 
 
 ### Terminal Windows
